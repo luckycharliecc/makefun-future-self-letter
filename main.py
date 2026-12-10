@@ -19,9 +19,11 @@ LETTER = (
 def get_letter():
     # One letter, 358 characters, no trailing newline: the gate counts
     # 1-500 chars. It is a letter to the writer's future self about one
-    # real lesson, not an essay or a list of tips.
+    # real lesson, not an essay or a list of tips. It opens with a direct
+    # address and closes with a signature, as a letter should.
     assert 1 <= len(LETTER) <= 500
     assert not LETTER.endswith("\n")
+    assert LETTER.startswith("Dear future me")
     return LETTER
 
 def main():
